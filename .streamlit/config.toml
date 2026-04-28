@@ -1,0 +1,26 @@
+[theme]
+
+primaryColor = "#0909b4"                   #buttons, links, highlights
+backgroundColor = "#007cf8"                #main background
+secondaryBackgroundColor = "#262730"       #sidebar, text area background
+textColor = "#e1e7eb"                      #main text color
+font = "serif"                               #"sans serif", "serif", or "monospace"
+
+
+#Clean light theme
+#backgroundColor = "#FFFFFF"
+#secondaryBackgroundColor = "#F0F2F6"
+#primaryColor = "#2196F3"
+#textColor = "#000000"
+
+#backgroundColor = "#0E1117"
+#secondaryBackgroundColor = "#1E2130"
+#primaryColor = "#4CAF50"
+#textColor = "#FFFFFF"
+
+
+
+
+#Professional dark theme
+
+
